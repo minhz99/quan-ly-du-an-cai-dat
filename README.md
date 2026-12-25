@@ -4,9 +4,9 @@ Phần mềm quản lý dự án, lịch làm việc và chấm công cho doanh 
 
 ## Tải về
 
-**[Tải bản 0.14.0](https://raw.githubusercontent.com/minhz99/quan-ly-du-an-cai-dat/main/quan-ly-du-an_0.14.0_x64-setup.exe)**
+**[Tải bản 0.15.0](https://raw.githubusercontent.com/minhz99/quan-ly-du-an-cai-dat/main/quan-ly-du-an_0.15.0_x64-setup.exe)**
 
-Link trên báo lỗi thì [tải file .zip](https://github.com/minhz99/quan-ly-du-an-cai-dat/archive/refs/heads/main.zip), giải nén rồi chạy `quan-ly-du-an_0.14.0_x64-setup.exe`.
+Link trên báo lỗi thì [tải file .zip](https://github.com/minhz99/quan-ly-du-an-cai-dat/archive/refs/heads/main.zip), giải nén rồi chạy `quan-ly-du-an_0.15.0_x64-setup.exe`.
 
 ## Cài đặt
 
