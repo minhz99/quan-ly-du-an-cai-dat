@@ -1,0 +1,11 @@
+{
+  "version": "0.10.0",
+  "pub_date": "2026-12-25T02:13:31.726Z",
+  "schema": "20261225060000_cai_dat",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYTlqSnhRVktiamZLb2VWbWUzZ1dGck5aT3ZkZGkzeXFPT2FZSTZvMmZKTUNqaG1FNDRhN0FsSjlDMXF0K2VONForandBbFdzcm51MnpTODk1d1NKWUUrbzRJYldqRFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTY0ODA1CWZpbGU6UXVhbiBseSBkdSBhbl8wLjEwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTAuMApxUWovSnlzNEh5RUVqdzF0TURxNkwzNkV5WEM4SlZJUjA2RjhVREx6YmFLWHRKNjlzT2FkZGRkVDAvbkpPU1VIdHNtaHRFREpubW50NzQ0K3NVUnBBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/minhz99/quan-ly-du-an-cai-dat/main/quan-ly-du-an_0.10.0_x64-setup.exe"
+    }
+  }
+}
