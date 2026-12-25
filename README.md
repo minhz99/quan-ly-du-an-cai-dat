@@ -1,18 +1,18 @@
-# Quản lý dự án
+# Projanto
 
 Phần mềm quản lý dự án, lịch làm việc và chấm công cho doanh nghiệp. Chạy trên Windows 10 và 11 (64-bit).
 
 ## Tải về
 
-**[Tải bản 0.16.0](https://raw.githubusercontent.com/minhz99/quan-ly-du-an-cai-dat/main/quan-ly-du-an_0.16.0_x64-setup.exe)**
+**[Tải bản 0.17.0](https://raw.githubusercontent.com/minhz99/setup-qlda/main/projanto_0.17.0_x64-setup.exe)**
 
-Link trên báo lỗi thì [tải file .zip](https://github.com/minhz99/quan-ly-du-an-cai-dat/archive/refs/heads/main.zip), giải nén rồi chạy `quan-ly-du-an_0.16.0_x64-setup.exe`.
+Link trên báo lỗi thì [tải file .zip](https://github.com/minhz99/setup-qlda/archive/refs/heads/main.zip), giải nén rồi chạy `projanto_0.17.0_x64-setup.exe`.
 
 ## Cài đặt
 
 1. Chạy file vừa tải. Nếu Windows hiện bảng xanh "Windows protected your PC", bấm **More info** rồi **Run anyway**. Bảng này hiện vì bộ cài chưa mua chứng chỉ của Microsoft.
 2. Mở phần mềm rồi chọn:
-   - **Vào công ty đã có:** dán mã công ty do quản trị gửi, đăng nhập bằng email và mật khẩu tạm.
+   - **Vào công ty đã có:** dán nguyên lời mời quản trị gửi, rồi đặt mật khẩu mới.
    - **Cài đặt cho công ty mới:** làm theo hướng dẫn từng bước trên màn hình.
 
 ## Cập nhật

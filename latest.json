@@ -1,15 +1,15 @@
 {
-  "version": "0.16.0",
-  "pub_date": "2026-12-25T07:45:39.092Z",
-  "schema": "20261225100000_tu_cham_cong",
+  "version": "0.17.0",
+  "pub_date": "2026-12-25T08:46:02.874Z",
+  "schema": "20261225130000_ban_cu_van_chay",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYTlqSnhRVktialE1ejUyMHRocGtjWjJKNDd4VmpaS2lVNGtITFhWQW1JcXNrZTFodk4yTWlWSUVZNFU4TndnVmQ4VStlQXlXMStuRGZoTGIrbU5VenZNbE9iWnFkYXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg0NzM1CWZpbGU6UXVhbiBseSBkdSBhbl8wLjE2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTYuMApxRmY5OGVwL2I3M05WK3NzN0ZPdW5HM1lITEcrRUZudEM3ZWk2WFU4cFZRdVBpTkJDUERxaEJzSE8ybFcvUmxlSTBaMVpSZCtpQkhVWDJUTFFkenVDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/minhz99/quan-ly-du-an-cai-dat/main/quan-ly-du-an_0.16.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYTlqSnhRVktiamIzemlhRzkwSXZxbGUrVitOQnpBVUZUY2VnT1JGT25NUklqNzhJb0Q5ekFhK05jZHd1WExnS1dYbXYzTHlIOTBCMlZEamJQV0pzUjNEOFFMWU5jWUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg4MzA5CWZpbGU6UHJvamFudG9fMC4xNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE3LjAKK25NbFlNT2dIWVIzM3BZSHVEbThaL3NnZldiL2lyb294OStyQXBpZm9iRitscUh2SldlK2VWQll6ZnhZVnF2bnpnS05JYWVyVlNhYnNiZXdrTXp4RFE9PQo=",
+      "url": "https://raw.githubusercontent.com/minhz99/setup-qlda/main/projanto_0.17.0_x64-setup.exe"
     },
     "du-phong": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYTlqSnhRVktialE1ejUyMHRocGtjWjJKNDd4VmpaS2lVNGtITFhWQW1JcXNrZTFodk4yTWlWSUVZNFU4TndnVmQ4VStlQXlXMStuRGZoTGIrbU5VenZNbE9iWnFkYXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg0NzM1CWZpbGU6UXVhbiBseSBkdSBhbl8wLjE2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTYuMApxRmY5OGVwL2I3M05WK3NzN0ZPdW5HM1lITEcrRUZudEM3ZWk2WFU4cFZRdVBpTkJDUERxaEJzSE8ybFcvUmxlSTBaMVpSZCtpQkhVWDJUTFFkenVDQT09Cg==",
-      "url": "https://minhz99.github.io/quan-ly-du-an-cai-dat/quan-ly-du-an_0.16.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYTlqSnhRVktiamIzemlhRzkwSXZxbGUrVitOQnpBVUZUY2VnT1JGT25NUklqNzhJb0Q5ekFhK05jZHd1WExnS1dYbXYzTHlIOTBCMlZEamJQV0pzUjNEOFFMWU5jWUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg4MzA5CWZpbGU6UHJvamFudG9fMC4xNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE3LjAKK25NbFlNT2dIWVIzM3BZSHVEbThaL3NnZldiL2lyb294OStyQXBpZm9iRitscUh2SldlK2VWQll6ZnhZVnF2bnpnS05JYWVyVlNhYnNiZXdrTXp4RFE9PQo=",
+      "url": "https://minhz99.github.io/setup-qlda/projanto_0.17.0_x64-setup.exe"
     }
   }
 }
