@@ -4,9 +4,9 @@ Phần mềm quản lý dự án, lịch làm việc và chấm công cho doanh 
 
 ## Tải về
 
-**[Tải bản 0.20.0](https://raw.githubusercontent.com/minhz99/setup-qlda/main/gantto_0.20.0_x64-setup.exe)**
+**[Tải bản 0.21.0](https://raw.githubusercontent.com/minhz99/setup-qlda/main/gantto_0.21.0_x64-setup.exe)**
 
-Link trên báo lỗi thì [tải file .zip](https://github.com/minhz99/setup-qlda/archive/refs/heads/main.zip), giải nén rồi chạy `gantto_0.20.0_x64-setup.exe`.
+Link trên báo lỗi thì [tải file .zip](https://github.com/minhz99/setup-qlda/archive/refs/heads/main.zip), giải nén rồi chạy `gantto_0.21.0_x64-setup.exe`.
 
 ## Cài đặt
 

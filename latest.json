@@ -1,15 +1,15 @@
 {
-  "version": "0.20.0",
-  "pub_date": "2026-12-25T12:06:35.235Z",
-  "schema": "20261225150000_ho_so",
+  "version": "0.21.0",
+  "pub_date": "2026-12-25T14:36:32.413Z",
+  "schema": "20261225160000_lich_cong_tac",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYTlqSnhRVktiamR5LzcwRE9pOHJ2TzVIRU9kSVo4MTJlaTc0cC82di92VlZEOWVGRVFmRWR2SU54YUw5cTJ0M0Q0dVV6SDArYkxXMkRzejZQTUlJV2JHcTdxaktFMmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAwMjkzCWZpbGU6R2FudHRvXzAuMjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMC4wCkV0SkFtOXNwYlFueVRQSXhnaGNDZzg1Y1g4L1VvUXV6SE84TnZheXNWbk9TRWZaMUNudEpZOXUwcFZrZ05jbG9HTzM1dGh0N3Z0UlRYMTN1bG9WVUNBPT0K",
-      "url": "https://raw.githubusercontent.com/minhz99/setup-qlda/main/gantto_0.20.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYTlqSnhRVktialI4SExyOHBaU1N2VHczTytpbEpmcjExb0V3Qk9oY2xWQld2NGxMdVBPaktWZW03MklxSnZOSUhGUGllL2NJaCttSXNRTnpQVUFmOUJJZmsxSVZuQUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA5MjcwCWZpbGU6R2FudHRvXzAuMjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMS4wCjZpVndic3p0c05JVE9ubFpWbEs4NEVQTFBMeVlwV2F5VjBJblFQcktRbUdRZ05kZVo3M0xTclordXJSWkRxN1Y5RHNsUjV2c3BQSmFKOStKZFR0SkJ3PT0K",
+      "url": "https://raw.githubusercontent.com/minhz99/setup-qlda/main/gantto_0.21.0_x64-setup.exe"
     },
     "du-phong": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYTlqSnhRVktiamR5LzcwRE9pOHJ2TzVIRU9kSVo4MTJlaTc0cC82di92VlZEOWVGRVFmRWR2SU54YUw5cTJ0M0Q0dVV6SDArYkxXMkRzejZQTUlJV2JHcTdxaktFMmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAwMjkzCWZpbGU6R2FudHRvXzAuMjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMC4wCkV0SkFtOXNwYlFueVRQSXhnaGNDZzg1Y1g4L1VvUXV6SE84TnZheXNWbk9TRWZaMUNudEpZOXUwcFZrZ05jbG9HTzM1dGh0N3Z0UlRYMTN1bG9WVUNBPT0K",
-      "url": "https://minhz99.github.io/setup-qlda/gantto_0.20.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYTlqSnhRVktialI4SExyOHBaU1N2VHczTytpbEpmcjExb0V3Qk9oY2xWQld2NGxMdVBPaktWZW03MklxSnZOSUhGUGllL2NJaCttSXNRTnpQVUFmOUJJZmsxSVZuQUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA5MjcwCWZpbGU6R2FudHRvXzAuMjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMS4wCjZpVndic3p0c05JVE9ubFpWbEs4NEVQTFBMeVlwV2F5VjBJblFQcktRbUdRZ05kZVo3M0xTclordXJSWkRxN1Y5RHNsUjV2c3BQSmFKOStKZFR0SkJ3PT0K",
+      "url": "https://minhz99.github.io/setup-qlda/gantto_0.21.0_x64-setup.exe"
     }
   }
 }
