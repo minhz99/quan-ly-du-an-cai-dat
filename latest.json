@@ -1,15 +1,15 @@
 {
-  "version": "0.17.0",
-  "pub_date": "2026-12-25T08:46:02.874Z",
+  "version": "0.18.0",
+  "pub_date": "2026-12-25T09:04:33.498Z",
   "schema": "20261225130000_ban_cu_van_chay",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYTlqSnhRVktiamIzemlhRzkwSXZxbGUrVitOQnpBVUZUY2VnT1JGT25NUklqNzhJb0Q5ekFhK05jZHd1WExnS1dYbXYzTHlIOTBCMlZEamJQV0pzUjNEOFFMWU5jWUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg4MzA5CWZpbGU6UHJvamFudG9fMC4xNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE3LjAKK25NbFlNT2dIWVIzM3BZSHVEbThaL3NnZldiL2lyb294OStyQXBpZm9iRitscUh2SldlK2VWQll6ZnhZVnF2bnpnS05JYWVyVlNhYnNiZXdrTXp4RFE9PQo=",
-      "url": "https://raw.githubusercontent.com/minhz99/setup-qlda/main/projanto_0.17.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYTlqSnhRVktiamJ3cGRCOW9ZdUd3WnVIbTg1Ym9XSmZqUjRWM1plYWRCUUR4c0ZZSHNTYjR3b0dLcjRkOFE2MGptV29NVkc2QlR2bG5iUVU2ZzVHMjFNNTE2bE1BTkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg5NDczCWZpbGU6UHJvamFudG9fMC4xOC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE4LjAKRzUvSkNsUGVwZFFKZkR1QnZ6TlRVbUhva2NodmpEUElwT3BmMlYwZ0FaRUhKaVA4OW4vZER6dHlsM1c1M0t1WjM2M0Ura3dxcjFkYzh0VENJVU9FREE9PQo=",
+      "url": "https://raw.githubusercontent.com/minhz99/setup-qlda/main/projanto_0.18.0_x64-setup.exe"
     },
     "du-phong": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYTlqSnhRVktiamIzemlhRzkwSXZxbGUrVitOQnpBVUZUY2VnT1JGT25NUklqNzhJb0Q5ekFhK05jZHd1WExnS1dYbXYzTHlIOTBCMlZEamJQV0pzUjNEOFFMWU5jWUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg4MzA5CWZpbGU6UHJvamFudG9fMC4xNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE3LjAKK25NbFlNT2dIWVIzM3BZSHVEbThaL3NnZldiL2lyb294OStyQXBpZm9iRitscUh2SldlK2VWQll6ZnhZVnF2bnpnS05JYWVyVlNhYnNiZXdrTXp4RFE9PQo=",
-      "url": "https://minhz99.github.io/setup-qlda/projanto_0.17.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYTlqSnhRVktiamJ3cGRCOW9ZdUd3WnVIbTg1Ym9XSmZqUjRWM1plYWRCUUR4c0ZZSHNTYjR3b0dLcjRkOFE2MGptV29NVkc2QlR2bG5iUVU2ZzVHMjFNNTE2bE1BTkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg5NDczCWZpbGU6UHJvamFudG9fMC4xOC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE4LjAKRzUvSkNsUGVwZFFKZkR1QnZ6TlRVbUhva2NodmpEUElwT3BmMlYwZ0FaRUhKaVA4OW4vZER6dHlsM1c1M0t1WjM2M0Ura3dxcjFkYzh0VENJVU9FREE9PQo=",
+      "url": "https://minhz99.github.io/setup-qlda/projanto_0.18.0_x64-setup.exe"
     }
   }
 }

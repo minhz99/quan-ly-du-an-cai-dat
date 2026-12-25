@@ -4,9 +4,9 @@ Phần mềm quản lý dự án, lịch làm việc và chấm công cho doanh 
 
 ## Tải về
 
-**[Tải bản 0.17.0](https://raw.githubusercontent.com/minhz99/setup-qlda/main/projanto_0.17.0_x64-setup.exe)**
+**[Tải bản 0.18.0](https://raw.githubusercontent.com/minhz99/setup-qlda/main/projanto_0.18.0_x64-setup.exe)**
 
-Link trên báo lỗi thì [tải file .zip](https://github.com/minhz99/setup-qlda/archive/refs/heads/main.zip), giải nén rồi chạy `projanto_0.17.0_x64-setup.exe`.
+Link trên báo lỗi thì [tải file .zip](https://github.com/minhz99/setup-qlda/archive/refs/heads/main.zip), giải nén rồi chạy `projanto_0.18.0_x64-setup.exe`.
 
 ## Cài đặt
 
