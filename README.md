@@ -4,9 +4,11 @@ Phần mềm quản lý dự án, lịch làm việc và chấm công cho doanh 
 
 ## Tải về
 
-**[Tải bản 0.21.0](https://raw.githubusercontent.com/minhz99/setup-qlda/main/gantto_0.21.0_x64-setup.exe)**
+**[Tải bản 0.22.0](https://github.com/minhz99/Gantto/releases/download/v0.22.0/gantto_0.22.0_x64-setup.exe)**
 
-Link trên báo lỗi thì [tải file .zip](https://github.com/minhz99/setup-qlda/archive/refs/heads/main.zip), giải nén rồi chạy `gantto_0.21.0_x64-setup.exe`.
+Link trên báo lỗi thì [tải ở nơi dự phòng](https://raw.githubusercontent.com/minhz99/Gantto/phat-hanh/gantto_0.22.0_x64-setup.exe).
+
+Mã kiểm tra SHA-256: `27a6307e89f68b9c88b3bcf2ca2ec1cd4e732a400a293694251946d30e9e5ebf`
 
 ## Cài đặt
 
@@ -25,4 +27,4 @@ Có bản mới cần nâng cấp cơ sở dữ liệu. Khi đó quản trị b�
 
 ## Dữ liệu
 
-Mỗi công ty lưu dữ liệu trong tài khoản Supabase của chính mình. Trang này chỉ chứa bộ cài.
+Mỗi công ty lưu dữ liệu trong tài khoản Supabase của chính mình.
